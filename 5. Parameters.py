@@ -1,3 +1,5 @@
+# Parameters
+
 # Default Parameter
 def my_function(name = "friend"):
     print("Hello", name)
