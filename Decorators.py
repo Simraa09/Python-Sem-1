@@ -1,3 +1,5 @@
+# Decorators
+
 # Decorator simple example
 def my_decorator(func):
     def wrapper():
