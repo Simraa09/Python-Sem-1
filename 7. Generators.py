@@ -10,6 +10,8 @@
 # • You can manually iterate through a generator using the next() function
 # • When there are no more values to yield, the generator raises a StopIteration exception
 
+
+# 1. Basic Generator
 def count_up_to(n):
     count = 1
     while count <= n:
@@ -20,23 +22,25 @@ for i in count_up_to(5):
 print()
 
 
-# Calculate sum of squares without creating a list
+# 2. Sum of Squares Using Generator Expression
+# Calculates the sum without creating a list.
 total = sum(x * x for x in range(10))
 print(total)
 print()
 
 
+# 3. List Comprehension vs Generator Expression
 # List comprehension - creates a list
 list_comp = [x * x for x in range(5)]
 print(list_comp)
-# Generator expression - creates a generator
+# Generator expression - creates a generator object
 gen_exp = (x * x for x in range(5))
 print(gen_exp)
 print(list(gen_exp))
 print()
 
 
-# Fibonacci
+# 4. Fibonacci Generator
 def fibonacci():
     a, b = 0, 1
     while True:
@@ -47,4 +51,3 @@ gen = fibonacci()
 for _ in range(10):
     print(next(gen))
 print()
-
