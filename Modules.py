@@ -1,6 +1,8 @@
-# • To create a module just save the code in a file with the file extension .py
-# • Use import statement to use the module
-# • To use function from module syntax is module_name.function_name
+# 1. User-Defined Modules
+# Create a module by saving code in a .py file.
+# Use import to access its functions.
+# Syntax: module_name.function_name()
+
 
 import mymodule as m
 m.greet_person('jay')
@@ -8,13 +10,13 @@ m.change_case('We are Testing Change CASE ')
 print()
 
 
-# import a specific components
+# Import a Specific Function
 from mymodule import greet_person
 greet_person('jayashree')
 print()
 
 
-# Math module
+# 2. Built-in Functions: min() and max()
 x = min(5, 10, 25)
 y = max(5, 10, 25)
 print(x)
@@ -22,7 +24,7 @@ print(y)
 print()
 
 
-#  math module additional functions
+# 3. Math Module
 import math
 x = math.ceil(1.4)
 y = math.floor(1.4)
@@ -33,13 +35,12 @@ print("Square root is ", math.sqrt(625))
 print()
 
 
-# RANDOM MODULE
-# randint(a,b)  -> Random integer
-# random()      -> Random float between 0 and 1
-# choice(seq)   -> Random element
-# shuffle(list) -> Shuffle list
+# 4. Random Module
+# randint(a, b)  -> Random integer
+# random()       -> Random float between 0 and 1
+# choice(seq)    -> Random element
+# shuffle(list)  -> Shuffle a list
 
-# Random module
 import random
 x=random.randint(1,10)
 subject = ("Python","ADBMS", "DSA")
@@ -48,12 +49,12 @@ print(mychoice)
 print(x)
 print()
 
-# DATETIME MODULE
+
+# 5. DateTime Module
 # date.today()   -> Current date
 # datetime.now() -> Current date and time
 # timedelta()    -> Date arithmetic
 
-#Date time module
 import datetime as d
 print(d.date.today())
 print(d.datetime.now())
@@ -61,6 +62,7 @@ print(d.timedelta())
 print()
 
 
+# Date Arithmetic Using timedelta
 from datetime import datetime, timedelta
 now = datetime.now()
 future_date = now + timedelta(days=10) # 10 days in the future
@@ -74,7 +76,7 @@ print(interval)
 print()
 
 
-# LAMDA FUNCTIONS
+# 6. Lambda Functions
 # map () -> Transform each element
 #        -> Iterable of modified values
 # filter () -> Select elements meeting a condition
@@ -83,13 +85,13 @@ print()
 #           -> Single value
 
 # Functional programming map()
-# Double the number
+# Map: Double Each Number
 nums = [1, 2, 3, 4]
 result = list(map(lambda x: x * 2, nums))
 print(result)
 print()
 
-# change to upper case
+# Map: Convert Names to Uppercase
 names = ["amit", "raj", "neha"]
 result = list(map(str.upper, names))
 print(result)
@@ -97,13 +99,13 @@ print()
 
 
 # Functional programming filter()
-# Print even numbers
+# Filter: Print Even Numbers
 nums = [1, 2, 3, 4, 5, 6]
 result = list(filter(lambda x: x % 2 == 0, nums))
 print(result)
 print()
 
-# print number greater than 50
+# Filter: Print Numbers Greater Than 50
 nums = [20, 55, 80, 15, 60,54,89]
 result = list(filter(lambda x: x > 50, nums))
 print(result)
@@ -111,7 +113,7 @@ print()
 
 
 from functools import reduce
-# sum of numbers
+# Reduce: Sum of Numbers
 nums = [1, 2, 3, 4,-7]
 result = reduce(lambda x, y: x + y, nums)
 print(result)
