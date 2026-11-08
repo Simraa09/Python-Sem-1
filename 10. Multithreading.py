@@ -1,10 +1,12 @@
+# Multithreading
+
 # • A thread is a lightweight process that performs a specific task within a program
 # • A thread is the smallest unit of execution in a process. Multiple threads in a process share the same code and global data but maintain their own stack and registers.
 # • Multithreading allows you to run multiple threads concurrently within a single process, which is also known as thread-based parallelism
 # • Multithreading is a technique that allows a program to execute multiple threads (smaller units of a process) concurrently.
 # • Program can perform multiple tasks at the same time, enhancing its efficiency and responsiveness
 
-# Key functions
+# Key Threading Functions
 # • start() → Begin thread execution
 # • sleep() → Pause thread
 # • join() → Wait for thread
@@ -32,7 +34,7 @@
 #         Other waiting threads can now acquire the lock.
 
 
-# Simple program
+# 1. Simple Thread Program
 from threading import Thread
 def task():
     print("Thread is running")
