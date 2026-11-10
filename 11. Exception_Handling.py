@@ -1,3 +1,4 @@
+# 1. Common Python Exceptions
 # ZeroDivisionError -> Divide by zero
 # ValueError        -> Wrong data type input
 # NameError         -> Undefined variable
@@ -10,6 +11,8 @@
 # Else: The else block lets you execute code when there is no error.
 # Finally: The finally block lets you execute code, regardless of the result of the try - and except blocks.
 
+
+# 2. Basic Try-Except
 try:
     num = int(input("Enter Number: "))
     print(100/num)
@@ -18,6 +21,7 @@ except:
 print()
 
 
+# 3. Handling an Undefined Variable
 try:
     print(x)
 except:
@@ -25,7 +29,7 @@ except:
 print()
 
 
-# Simple example
+# 4. Handling Specific and General Exceptions
 try:
     print(x)
     print(str)
@@ -36,7 +40,7 @@ except:
 print()
 
 
-# divide by 0
+# 5. Handling Division by Zero
 try:
     a = 10
     b = 0
@@ -46,7 +50,7 @@ except:
 print()
 
 
-# Multiple exceptions
+# 6. Handling Multiple Exceptions
 try:
     num = int(input("Enter Number: "))
     print(100/num)
@@ -57,7 +61,7 @@ except ValueError:
 print()
 
 
-# use of finally
+# 7. Using Finally Block
 try:
     print("Processing Transaction")
     amount = int(input())
@@ -70,6 +74,7 @@ finally:
 print()
 
 
+# 8. Bank Withdrawal Using raise
 balance = 10000
 try:
     amount = float(input("Enter withdrawal amount: "))
@@ -87,7 +92,7 @@ except Exception as e:
 print()
 
 
-# One Block for Multiple Exceptions
+# 9. One Except Block for Multiple Exceptions
 try:
     num = int(input("Enter number: "))
     result = 100 / num
@@ -97,7 +102,7 @@ except (ValueError, ZeroDivisionError):
 print()
 
 
-# Using Else Block
+# 10. Using Else Block
 try:
     num = int(input("Enter number: "))
     result = 100 / num
@@ -108,7 +113,7 @@ else:
 print()
 
 
-#Using Finally Block
+# 11. Using Finally Block with File Handling
 try:
     file = open("test.txt")
     data = file.read()
@@ -119,7 +124,7 @@ finally:
 print()
 
 
-# Else and Finally Together
+# 12. Using Else and Finally Together
 try:
     num = int(input("Enter a number: "))
     result = 50 / num
@@ -134,14 +139,15 @@ finally:
 print()
 
 
-# Exception Object
+# 13. Exception Object
 try:
     a = 10 / 0
 except ZeroDivisionError as e:
     print("Exception Message:", e)
 print()
 
-# Password Validation
+
+# 14. Password Validation Using raise
 try:
     password = input("Enter password: ")
     if len(password) < 8:
@@ -151,7 +157,7 @@ except ValueError as e:
     print(e)
 print()
 
-# Nested Try-Except
+# 15. Nested Try-Except
 try:
     num = int(input("Enter number: "))
     try:
@@ -164,7 +170,7 @@ except ValueError:
 print()
 
 
-# Raising exception
+# 16. Raising an Exception
 age = int(input("Enter Age: "))
 if age < 18:
     raise ValueError("Age must be 18 or above")
@@ -172,7 +178,7 @@ print("Eligible")
 print()
 
 
-# Printing Report
+# 17. Student Report Using Exception Handling
 roll = int(input("Enter Roll Number: "))
 name = input("Enter Name: ")
 marks = float(input("Enter Marks: "))
