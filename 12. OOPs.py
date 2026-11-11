@@ -1,3 +1,5 @@
+# OOPs (Object-Oriented Programming) 
+
 # Python is an object-oriented language, allowing us to structure
 # code using classes and objects for better organization and reusability.
 
@@ -8,10 +10,7 @@
 # 4. Allows you to build reusable applications with less code.
 
 
-# ============================================================
 # 1. CONSTRUCTOR (__init__)
-# ============================================================
-
 # A constructor is a special method automatically called when
 # an object is created. It is used to initialize instance variables.
 
@@ -29,7 +28,6 @@
 
 
 print("\n========== EXAMPLE 1: CONSTRUCTOR WITH PARAMETER ==========")
-
 # This program demonstrates how a constructor initializes an object.
 # It also shows how to access an object's attributes and call its method.
 
@@ -51,7 +49,6 @@ print()
 
 
 print("\n========== EXAMPLE 2: DEFAULT CONSTRUCTOR ==========")
-
 # This program demonstrates a constructor without additional parameters.
 # The constructor initializes roll number and name when the object is created.
 
@@ -67,28 +64,22 @@ print("Name:", s1.name)
 print()
 
 
-# ============================================================
 # 2. TYPES OF DATA MEMBERS
-# ============================================================
-
-# 1. Instance Data Member:
-#    - Declared using self.
-#    - Each object gets its own copy.
-#    - Changes in one object do not affect other objects.
-
-# 2. Class Data Member:
-#    - Declared inside the class but outside methods.
-#    - Shared by all objects of the class.
-#    - Only one shared copy exists.
-
-# 3. Private Data Member:
-#    - Begins with double underscore (__).
-#    - Cannot be directly accessed using its normal name outside the class.
-#    - Used for data hiding and encapsulation.
+    # 1. Instance Data Member:
+        #- Declared using self.
+        #- Each object gets its own copy.
+        #- Changes in one object do not affect other objects.
+    # 2. Class Data Member:
+        #- Declared inside the class but outside methods.
+        #- Shared by all objects of the class.
+        #- Only one shared copy exists.
+    # 3. Private Data Member:
+        #- Begins with double underscore (__).
+        #- Cannot be directly accessed using its normal name outside the class.
+        #- Used for data hiding and encapsulation.
 
 
 print("\n========== EXAMPLE 3: TYPES OF DATA MEMBERS ==========")
-
 # This program demonstrates class, instance and private data members.
 # Two objects are created to show how instance values differ while the class value is shared.
 
@@ -115,7 +106,6 @@ s2.display()
 
 
 print("\n========== EXAMPLE 4: INVALID MARKS ASSIGNMENT ==========")
-
 # This program demonstrates direct modification of an instance variable.
 # Unlike a private variable, the public marks variable can be assigned any value.
 
@@ -128,27 +118,20 @@ s.marks = 150  # Invalid value, but Python allows this assignment
 print(s.marks)
 
 
-# ============================================================
 # 3. GETTER AND SETTER METHODS
-# ============================================================
 
-# Getter:
-# A getter method gets (reads) the value of an attribute.
+# Getter: A getter method gets (reads) the value of an attribute.
+    # Example syntax:
+    # def get_variable(self):
+    #     return self.__variable
 
-# Example syntax:
-# def get_variable(self):
-#     return self.__variable
-
-# Setter:
-# A setter method sets (updates) the value of an attribute.
-
-# Example syntax:
-# def set_variable(self, value):
-#     self.__variable = value
+# Setter: A setter method sets (updates) the value of an attribute.
+    # Example syntax:
+    # def set_variable(self, value):
+    #     self.__variable = value
 
 
 print("\n========== EXAMPLE 5: GETTER METHOD ==========")
-
 # This program demonstrates how to retrieve a private variable's value.
 # The getter method provides controlled access to the private marks variable.
 
@@ -166,7 +149,6 @@ print(s.get_marks())
 
 
 print("\n========== EXAMPLE 6: SETTER METHOD ==========")
-
 # This program demonstrates how to modify a private variable.
 # The setter method updates the marks value through a method call.
 
@@ -182,7 +164,6 @@ s.set_marks(90)
 
 
 print("\n========== EXAMPLE 7: GETTER + SETTER ==========")
-
 # This program demonstrates both getter and setter methods together.
 # The getter displays the original marks and the setter modifies them.
 
@@ -199,15 +180,11 @@ class Student:
 s = Student()
 
 print("Before Setter marks are:", s.get_marks())
-
 s.set_marks(95)
-
 print("After modification marks are:", s.get_marks())
 
 
-# ============================================================
 # 4. PROPERTY DECORATOR
-# ============================================================
 
 # The @property decorator allows us to access a getter method
 # like a normal variable instead of calling it like a method.
@@ -217,7 +194,6 @@ print("After modification marks are:", s.get_marks())
 
 
 print("\n========== EXAMPLE 8: USING PROPERTY DECORATOR ==========")
-
 # This program demonstrates the @property and @marks.setter decorators.
 # It allows marks to be accessed like an attribute and accepts values only between 0 and 100.
 
@@ -240,18 +216,14 @@ s.marks = 80
 print(s.marks)
 
 
-# ============================================================
 # 5. GETTER AND SETTER FOR MULTIPLE VARIABLES
-# ============================================================
 
 # A single setter method can accept multiple values and assign them
 # to different private variables of an object.
-
 # A getter method can retrieve and display multiple values together.
 
 
 print("\n========== EXAMPLE 9: MULTIPLE VARIABLES ==========")
-
 # This program demonstrates storing and retrieving multiple private variables.
 # It accepts student details through input and validates marks before assigning them.
 
@@ -291,16 +263,13 @@ print("\nStudent Details")
 s1.get_data()
 
 
-# ============================================================
 # 6. SEPARATE GETTER AND SETTER FOR EACH VARIABLE
-# ============================================================
 
 # Each private variable can have its own getter and setter method.
 # This allows individual variables to be accessed and modified separately.
 
 
 print("\n========== EXAMPLE 10: EMPLOYEE GETTER AND SETTER ==========")
-
 # This program demonstrates separate getter and setter methods for employee details.
 # It also validates salary to ensure that only positive values are accepted.
 
@@ -344,9 +313,7 @@ print("Employee Name:", e1.get_name())
 print("Salary:", e1.get_salary())
 
 
-# ============================================================
 # 7. STUDENT RESULT SYSTEM
-# ============================================================
 
 # This program uses private variables to store student details and subject marks.
 # It calculates total marks and percentage using the math module's ceil() function.
@@ -401,9 +368,7 @@ print("Student 2 Data\n")
 s2.get_result()
 
 
-# ============================================================
 # 8. DESTRUCTOR (__del__)
-# ============================================================
 
 # A destructor is a special method automatically called when
 # an object is destroyed. It is used to release resources.
@@ -415,7 +380,6 @@ s2.get_result()
 
 
 print("\n========== EXAMPLE 12: CONSTRUCTOR AND DESTRUCTOR ==========")
-
 # This program demonstrates the execution of a constructor and destructor.
 # The constructor is called when the object is created and del is used to delete the object.
 
@@ -431,9 +395,7 @@ s1 = Student("Rahul")
 del s1
 
 
-# ============================================================
 # 9. CLASS METHOD (@classmethod)
-# ============================================================
 
 # A class method operates on class variables rather than instance variables.
 # It is defined using the @classmethod decorator.
@@ -445,7 +407,6 @@ del s1
 
 
 print("\n========== EXAMPLE 13: CONSTRUCTOR COUNTER USING CLASS METHOD ==========")
-
 # This program counts the number of objects created using a class variable.
 # The class method displays the total count, while the destructor decreases it when an object is deleted.
 
@@ -470,22 +431,17 @@ s2 = Student("B")
 s3 = Student("C")
 
 Student.total_students()
-
 del s2
-
 Student.total_students()
 
 
-# ============================================================
 # 10. FILE HANDLING USING CONSTRUCTOR AND DESTRUCTOR
-# ============================================================
 
 # A constructor can open a file when an object is created.
 # A destructor can close the file when the object is destroyed.
 
 
 print("\n========== EXAMPLE 14: FILE HANDLING ==========")
-
 # This program demonstrates opening and writing to a file using a constructor.
 # The destructor closes the file when the object is deleted.
 
@@ -502,25 +458,19 @@ class Report:
         print("File Closed")
 
 r1 = Report("report.txt")
-
 r1.write_data("Python Constructor Example")
-
 with open("report.txt", "r") as f:
     print(f.read())
-
 del r1
 
 
-# ============================================================
 # 11. ANOTHER GETTER AND SETTER EXAMPLE
-# ============================================================
 
 # Getter methods return the values of private variables.
 # Setter methods update the values of private variables.
 
 
 print("\n========== EXAMPLE 15: EMPLOYEE GETTER AND SETTER ==========")
-
 # This program demonstrates getter and setter methods for employee name and age.
 # It modifies the employee details after creating the object.
 
@@ -544,18 +494,13 @@ class Employee:
         return
 
 e1 = Employee("Bhavana", 24)
-
 print("Name:", e1.get_name(), "Age:", e1.get_age())
-
 e1.set_name("Archana")
 e1.set_age(21)
-
 print("Name:", e1.get_name(), "Age:", e1.get_age())
 
 
-# ============================================================
 # 12. PROPERTY OBJECT USING property()
-# ============================================================
 
 # A property object in Python is a special object that allows us to
 # control access to class attributes using getter and setter methods.
@@ -568,7 +513,6 @@ print("Name:", e1.get_name(), "Age:", e1.get_age())
 
 
 print("\n========== EXAMPLE 16: USING PROPERTY FUNCTION ==========")
-
 # This program demonstrates the property() function to create property objects.
 # It allows employee name and age to be accessed and modified like normal attributes.
 
@@ -595,10 +539,7 @@ class Employee:
     age = property(get_age, set_age, "age")
 
 e1 = Employee("Bhavana", 24)
-
 print("Name:", e1.name, "Age:", e1.age)
-
 e1.name = "Archana"
 e1.age = 23
-
 print("Name:", e1.name, "Age:", e1.age)
