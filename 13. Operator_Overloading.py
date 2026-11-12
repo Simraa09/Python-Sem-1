@@ -1,14 +1,11 @@
 # OPERATOR OVERLOADING
-# ============================================================
 
 # Operator overloading is a feature in Python that enables the same
 # operator to perform different actions depending on the type of objects.
-
 # Python uses magic methods (also called dunder methods)
 # to overload operators.
 
 # Commonly Used Magic Methods:
-
 # Operator       Magic Method
 # +              __add__()
 # -              __sub__()
@@ -34,8 +31,7 @@
 #    len() (__len__), indexing [] (__getitem__),
 #    assignment []= (__setitem__)
 
-# Logical operators (and, or) and identity operator (is)
-# cannot be overloaded.
+# Logical operators (and, or) and identity operator (is) cannot be overloaded.
 
 # Advantages of Operator Overloading:
 # 1. Improved readability.
@@ -46,7 +42,6 @@
 
 
 print("\n========== EXAMPLE 1: OPERATOR OVERLOADING USING + ==========")
-
 # This program demonstrates overloading the + operator using __add__().
 # It adds the marks values of two Student objects.
 
@@ -60,12 +55,10 @@ class Student:
 # s1 = Student(int(input("Enter value ")))
 s2 = Student("50")
 s1 = Student("Good ")
-
 print("Total:", s1 + s2)
 
 
 print("\n========== EXAMPLE 2: OVERLOADING COMPARISON OPERATOR > ==========")
-
 # This program demonstrates overloading the > operator using __gt__().
 # It compares the values of two objects and displays which object is greater.
 
@@ -86,7 +79,6 @@ else:
 
 
 print("\n========== EXAMPLE 3: OVERLOADING < AND == OPERATORS ==========")
-
 # This program demonstrates overloading the less than and equal to operators.
 # __lt__() compares two objects, while __eq__() checks whether their values are equal.
 
@@ -122,16 +114,13 @@ else:
     print("Not equal")
 
 
-# ============================================================
+
 # 2. STATIC METHOD
-# ============================================================
 
 # A static method is a method inside a class that does not use
 # self or cls.
-
 # It behaves like a regular function but is placed inside a class
 # because it logically belongs to that class.
-
 # It is defined using the @staticmethod decorator.
 
 # Features:
@@ -155,7 +144,6 @@ else:
 
 
 print("\n========== EXAMPLE 4: STATIC METHOD - CALCULATOR ==========")
-
 # This program demonstrates a static method using the @staticmethod decorator.
 # It calculates the area of a rectangle without creating an object.
 
@@ -163,12 +151,10 @@ class Calculator:
     @staticmethod
     def area_rectangle(length, width):
         return length * width
-
 print(Calculator.area_rectangle(10, 5))
 
 
 print("\n========== EXAMPLE 5: STATIC METHOD - TEMPERATURE CONVERSION ==========")
-
 # This program demonstrates temperature conversion using a static method.
 # It converts Celsius into Fahrenheit without using instance or class variables.
 
@@ -176,19 +162,15 @@ class Temperature:
     @staticmethod
     def celsius_to_fahrenheit(c):
         return (c * 9/5) + 32
-
 print(Temperature.celsius_to_fahrenheit(30))
 
 
-# ============================================================
+
 # 3. DELEGATION
-# ============================================================
 
 # Delegation is when one object passes (delegates) a task to another
 # object instead of performing the task itself.
-
 # It is often used to reuse functionality without inheritance.
-
 # Delegation represents a HAS-A relationship.
 
 # Advantages of Delegation:
@@ -199,7 +181,6 @@ print(Temperature.celsius_to_fahrenheit(30))
 
 
 print("\n========== EXAMPLE 6: DELEGATION - CAR AND ENGINE ==========")
-
 # This program demonstrates delegation using Car and Engine classes.
 # The Car object delegates the engine starting task to an Engine object.
 
@@ -214,13 +195,11 @@ class Car:
     def drive(self):
         self.engine.start()
         print("Car Moving")
-
 c = Car()
 c.drive()
 
 
 print("\n========== EXAMPLE 7: DELEGATION - BANK AND ACCOUNT ==========")
-
 # This program demonstrates delegation between Bank and Account classes.
 # The Bank object delegates the account display task to an Account object.
 
@@ -234,13 +213,11 @@ class Bank:
 
     def show(self):
         self.acc.display()
-
 b = Bank()
 b.show()
 
 
 print("\n========== EXAMPLE 8: MULTIPLE DELEGATION ==========")
-
 # This program demonstrates multiple delegation using Printer and Scanner classes.
 # The Photocopier object delegates printing and scanning tasks to separate objects.
 
@@ -260,28 +237,24 @@ class Photocopier:
     def do_work(self):
         self.printer.print_doc()
         self.scanner.scan_doc()
-
 p = Photocopier()
 p.do_work()
 
 
-# ============================================================
+
 # 4. CONTAINER CLASS
-# ============================================================
 
 # A container class is a class that holds (contains) other objects,
 # often in a list, dictionary or another collection.
+# A container class represents a HAS-A relationship.
 
 # Features:
 # 1. A container class contains objects of another class as its members.
 # 2. It manages and stores multiple objects.
 # 3. It can provide custom access and behavior for contained objects.
 
-# A container class represents a HAS-A relationship.
-
 
 print("\n========== EXAMPLE 9: CONTAINER CLASS - DEPARTMENT AND STUDENT ==========")
-
 # This program demonstrates a Department class containing Student objects.
 # The Department stores multiple students in a list and displays their names.
 
@@ -299,9 +272,7 @@ class Department:
     def show(self):
         for s in self.students:
             print(s.name)
-
 d = Department()
-
 d.add_student(Student("Amit"))
 d.add_student(Student("Riya"))
 
@@ -327,18 +298,14 @@ class Team:
     def display_team(self):
         for p in self.players:
             print(p.name)
-
 team = Team()
-
 team.add_player(Player("Virat"))
 team.add_player(Player("Rohit"))
 team.add_player(Player("Hardik"))
-
 team.display_team()
 
 
 print("\n========== EXAMPLE 11: CONTAINER CLASS - BUS AND PASSENGERS ==========")
-
 # This program demonstrates a Bus class containing Passenger objects.
 # It displays passenger names and calculates the total number of passengers using len().
 
@@ -356,36 +323,24 @@ class Bus:
     def show(self):
         for p in self.passengers:
             print(p.name)
-
 bus = Bus()
-
 bus.add_passenger(Passenger("Ram"))
 bus.add_passenger(Passenger("Shyam"))
-
 bus.show()
-
 print("Number of passengers are:", len(bus.passengers))
 
 
-# ============================================================
+
 # 5. SUMMARY
-# ============================================================
 
-# Operator Overloading:
-# Giving additional meaning to operators using magic methods.
+# Operator Overloading: Giving additional meaning to operators using magic methods.
 
-# Static Method:
-# A method that does not use instance or class variables.
+# Static Method: A method that does not use instance or class variables.
 
-# Class Method:
-# A method that works with class variables using cls.
+# Class Method: A method that works with class variables using cls.
 
-# Delegation:
-# One object forwards work to another object.
-# It represents a HAS-A relationship.
+# Delegation: One object forwards work to another object. It represents a HAS-A relationship.
 
-# Container Class:
-# A class that stores and manages objects of another class.
+# Container Class: A class that stores and manages objects of another class.
 
-# HAS-A Relationship:
-# A relationship formed through delegation and container classes.
+# HAS-A Relationship: A relationship formed through delegation and container classes.
