@@ -1,4 +1,4 @@
-#formatted strings
+#Formatted Strings
 name = "Simraa"
 subject = "Python"
 msg = f"Hello {name}, welcome to {subject} class!"
