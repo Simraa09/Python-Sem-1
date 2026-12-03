@@ -1,3 +1,4 @@
+# Function to calculate quotient and remainder
 def func(a, b):
     div = a // b
     rem = a % b
