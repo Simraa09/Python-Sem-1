@@ -1,5 +1,4 @@
 # INHERITANCE
-# ============================================================
 
 # Inheritance is a mechanism in which one class acquires the properties
 # and methods of another class.
@@ -10,23 +9,18 @@
 # 3. Easy Maintenance
 
 
-# ============================================================
 # 1. SINGLE INHERITANCE
-# ============================================================
-
 # Single inheritance is the simplest form of inheritance where a child
 # class inherits attributes and methods from only one parent class.
 
 # Syntax:
 # class A:
 #     pass
-#
 # class B(A):
 #     pass
 
 
 print("\n========== EXAMPLE 1: SINGLE INHERITANCE ==========")
-
 # This program demonstrates single inheritance using Parent and Child classes.
 # The child object can access both its own method and the parent class method.
 
@@ -39,7 +33,6 @@ class Parent:
 class Child(Parent):
     def childMethod(self):
         print("Calling child method")
-
 # Instance of child
 c = Child()
 
@@ -48,9 +41,8 @@ c.childMethod()
 c.parentMethod()
 
 
-# ============================================================
+
 # 2. MULTIPLE INHERITANCE
-# ============================================================
 
 # Multiple inheritance in Python allows a class to inherit from
 # more than one parent class.
@@ -62,7 +54,6 @@ c.parentMethod()
 
 
 print("\n========== EXAMPLE 2: MULTIPLE INHERITANCE ==========")
-
 # This program demonstrates multiple inheritance using Father and Mother classes.
 # The Child class inherits and accesses methods from both parent classes.
 
@@ -76,27 +67,22 @@ class Mother:
 
 class Child(Father, Mother):
     pass
-
 c = Child()
-
 c.skill1()
 c.skill2()
 
 
-# ============================================================
+
 # 3. METHOD RESOLUTION ORDER (MRO)
-# ============================================================
 
 # When methods with the same name are defined in multiple parent classes,
 # Python follows a specific order to decide which method to execute.
-
 # This order is called Method Resolution Order (MRO).
 
 # MRO Algorithm:
 # 1. First, Python looks for the method in the child class itself.
 # 2. If not found, it searches the parent classes in the order listed.
 # 3. This continues until the method is found or all classes are searched.
-
 # MRO is determined using the C3 Linearization algorithm.
 
 # Syntax:
@@ -104,7 +90,6 @@ c.skill2()
 
 
 print("\n========== EXAMPLE 3: METHOD RESOLUTION ORDER ==========")
-
 # This program demonstrates MRO when both parent classes have the same method.
 # Since Father is listed first, Python executes Father's skill() method first.
 
@@ -118,10 +103,8 @@ class Mother:
 
 class Child(Father, Mother):
     pass
-
 c = Child()
 c.skill()
-
 print("\nMethod Resolution Order:")
 print(Child.mro())
 
@@ -129,7 +112,6 @@ print(Child.mro())
 # Another example of multiple inheritance with different methods
 
 print("\n========== EXAMPLE 4: MULTIPLE INHERITANCE WITH DIFFERENT METHODS ==========")
-
 # This program demonstrates a student inheriting academic and sports functionality.
 # The Student class can access methods from both Academic and Sports classes.
 
@@ -143,26 +125,21 @@ class Sports:
 
 class Student(Academic, Sports):
     pass
-
 s = Student()
-
 s.study()
 s.play()
 
 
-# ============================================================
+
 # 4. USING super() IN MULTIPLE INHERITANCE
-# ============================================================
 
 # The super() function is used by a child class to call a method
 # from the next class in the inheritance hierarchy.
-
 # In multiple inheritance, super() strictly follows the MRO order
 # to determine which method to call.
 
 
 print("\n========== EXAMPLE 5: USING super() IN MULTIPLE INHERITANCE ==========")
-
 # This program demonstrates how super() works in multiple inheritance.
 # Each class calls the next class's show() method according to the MRO.
 
@@ -184,24 +161,19 @@ class D(B, C):
     def show(self):
         print("Class D")
         super().show()
-
 d = D()
 d.show()
-
 print("\nMethod Resolution Order:")
 print(D.mro())
 
 
-# ============================================================
+
 # 5. RESULT MANAGEMENT USING MULTIPLE INHERITANCE
-# ============================================================
 
 # Multiple inheritance can be used to combine different functionalities
 # from separate classes into one child class.
 
-
 print("\n========== EXAMPLE 6: RESULT MANAGEMENT ==========")
-
 # This program demonstrates result calculation using multiple inheritance.
 # The Result class inherits internal and external marks from two parent classes.
 
@@ -216,14 +188,12 @@ class ExternalMarks:
 class Result(InternalMarks, ExternalMarks):
     def total(self):
         print("Total =", self.internal() + self.external())
-
 r = Result()
 r.total()
 
 
-# ============================================================
+
 # 6. MULTILEVEL INHERITANCE
-# ============================================================
 
 # Multilevel inheritance happens hierarchically such that a derived
 # class inherits from another derived class.
@@ -241,7 +211,6 @@ r.total()
 
 
 print("\n========== EXAMPLE 7: MULTILEVEL INHERITANCE - STUDENT DETAILS ==========")
-
 # This program demonstrates multilevel inheritance using three classes.
 # PlacementStudent inherits methods from MCAStudent as well as Student.
 
@@ -261,9 +230,7 @@ class PlacementStudent(MCAStudent):
         print("Name:", self.name)
         print("Course:", self.course)
         print("Company:", self.company)
-
 p = PlacementStudent()
-
 p.get_student()
 p.get_course()
 p.get_company()
@@ -271,7 +238,6 @@ p.display()
 
 
 print("\n========== EXAMPLE 8: MULTILEVEL INHERITANCE - RESULT ==========")
-
 # This program demonstrates multilevel inheritance for calculating student results.
 # Result inherits student details from Student and marks functionality from Marks.
 
@@ -294,9 +260,7 @@ class Result(Marks):
         print("Name:", self.name)
         print("Marks:", self.marks)
         print("Result:", self.status)
-
 r = Result()
-
 r.accept()
 r.get_marks()
 r.calculate()
