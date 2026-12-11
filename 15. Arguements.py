@@ -1,4 +1,4 @@
-# use of *args
+# 1. *args - VARIABLE LENGTH POSITIONAL ARGUMENTS
 def my_fun(*args):
     print("First argument:", args[0])
     print("Second argument:", args[1])
@@ -8,7 +8,7 @@ my_fun(12,23,"jay")
 print()
 
 
-# Find Maximum Value
+# 2. FIND MAXIMUM VALUE USING *args
 def get_max(*num):
     if len(num) == 0:
         return None
@@ -22,7 +22,7 @@ print(get_max('arush','Payal','zarina','Yogesh'))
 print()
 
 
-# using **kwrgs
+# 3. **kwargs - VARIABLE LENGTH KEYWORD ARGUMENTS
 def new_fun(**myvar):
     print("Argument Type is :", type(myvar))
     print("Name:", myvar["name"])
@@ -32,7 +32,7 @@ new_fun(name = "Tejas", age = 21, city = "Pune")
 print()
 
 
-# combining regular arguments with args and kwargs
+# 4. COMBINING REGULAR ARGUMENTS, *args AND **kwargs
 def my_function(title, *args, **kwargs):
  print(title)
  print("CR is ",args[0], "\nLR is ",args[1])
@@ -43,8 +43,12 @@ my_function("Div A Info","Chintamani","Bhavya", age = 24, city = "Pune")
 print()
 
 
-
-# demo of LEGB rule
+# 5. LEGB RULE - VARIABLE SCOPE
+# LEGB defines the order in which Python searches for variables.
+    # L - Local: Inside the current function.
+    # E - Enclosing: Inside the outer function.
+    # G - Global: At the module level.
+    # B - Built-in: Predefined Python names.
 x = "global"
 def outer():
     x = "enclosing"
@@ -58,7 +62,8 @@ print("Global:", x)
 print()
 
 
-# Using Global
+# 6. USING GLOBAL KEYWORD
+# global allows a function to modify a global variable.
 x = "global"
 def change_global():
     global x
@@ -68,7 +73,9 @@ print(x)
 print()
 
 
-# Using Non local
+# 7. USING NONLOCAL KEYWORD
+# nonlocal allows an inner function to modify a variable
+# defined in its nearest enclosing function.
 def outer():
     x = "enclosing"
     #y = 3
@@ -81,7 +88,9 @@ outer()
 print()
 
 
-#without global or nonlocal
+# 8. WITHOUT GLOBAL OR NONLOCAL
+# Assigning a variable inside a function creates a local variable.
+# It does not modify the enclosing or global variable.
 x = "global"
 def outer():
     x = "enclosing"
@@ -95,7 +104,9 @@ print("Global:", x)
 print()
 
 
-# Nested Function
+# 9. NESTED FUNCTION
+# A nested function is a function defined inside another function.
+# The inner function can access variables from the outer function.
 def outer():
     message = "Hello from outer"
     def inner():
@@ -105,6 +116,9 @@ outer()
 print()
 
 
+# 10. FUNCTION FACTORY
+# A function can return another function.
+# The returned function can be stored in a variable and called later.
 def operation_factory(op):
     def add(a, b): return a + b
     def mul(a, b): return a * b
@@ -117,7 +131,9 @@ print(f(3, 4))
 print()
 
 
-# pass function as argument
+# 11. PASSING FUNCTION AS AN ARGUMENT
+# Functions can be passed as arguments to other functions.
+# Such functions are called higher-order functions.
 def add(x, y):
     return x + y
 def mul(x,y):
