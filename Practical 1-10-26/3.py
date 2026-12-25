@@ -1,4 +1,4 @@
-#Reverse the accepted string
+# Reverse the accepted string
 string = input("Enter a string: ")
 rev = ""
 for i in range(len(string)-1,-1,-1):

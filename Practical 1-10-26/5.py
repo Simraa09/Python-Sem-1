@@ -1,4 +1,4 @@
-#Remove the duplicates from the list
+# Remove the duplicates from the list
 lst = [1,2,3,4,5,1,2,3]
 new_lst = []
 for i in lst:
@@ -7,7 +7,7 @@ for i in lst:
     new_lst.append(i)
 print("With logical code: ",new_lst)
 
-#optimum code
+# Optimized code
 lst2 = [1,2,3,2,5,6,1]
 new_lst2 = list(set(lst2))
 print("With optimum code: ",new_lst)

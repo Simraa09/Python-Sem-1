@@ -1,4 +1,4 @@
-#Print square of first N numbers staring from S
+# Print square of first N numbers staring from S
 S = int(input("Enter a number: "))
 N = int(input("Enter the limit: "))
 
